@@ -1,0 +1,26 @@
+quarter,subreddit,n_posts
+2026-Q2,Mounjaro,209
+2026-Q2,Peptides,127
+2026-Q2,Retatrutide,89
+2026-Q2,Semaglutide,77
+2026-Q2,Biohacking,57
+2026-Q2,BodyHackGuide,57
+2026-Q2,Biohackers,25
+2026-Q2,PeptidePathways,15
+2026-Q2,Nootropics,15
+2026-Q2,Peptidesource,13
+2026-Q3,Mounjaro,688
+2026-Q3,Peptides,417
+2026-Q3,Retatrutide,198
+2026-Q3,Semaglutide,139
+2026-Q3,Nootropics,53
+2026-Q3,Cerebrolysin,33
+2026-Q3,bpc_157,10
+2026-Q4,Mounjaro,536
+2026-Q4,Peptides,92
+2026-Q4,Semaglutide,84
+2026-Q4,BodyHackGuide,45
+2026-Q4,Retatrutide,29
+2026-Q4,PeptideTides,17
+2026-Q4,NTNPerformance,16
+all,"other subreddit-quarter cells (15, suppressed)",<10 each

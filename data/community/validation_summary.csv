@@ -1,0 +1,8 @@
+field,reference,n_posts,metric,value
+compounds,AI-assisted reference coder (blind),250,exact set agreement,0.892
+topic,AI-assisted reference coder (blind),250,Cohen's kappa,0.67
+outcome,AI-assisted reference coder (blind),250,Cohen's kappa,0.61
+adverse_events,"pharmacist, blind",20,term-level precision,0.81 (13/16)
+adverse_events,"pharmacist, blind",20,term-level recall,0.72 (13/18)
+outcome,"pharmacist, blind",19,identical code,12/19
+minor_flag,"pharmacist, blind",20,minors detected,1/1

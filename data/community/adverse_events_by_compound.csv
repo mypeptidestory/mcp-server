@@ -1,0 +1,50 @@
+compound,adverse_event_term,n_first_hand_posts_reporting,n_first_hand_posts_for_compound,pct_of_first_hand_posts
+tirzepatide,Nausea,132,1054,12.5
+tirzepatide,Diarrhoea,92,1054,8.7
+tirzepatide,Fatigue,82,1054,7.8
+tirzepatide,Vomiting,62,1054,5.9
+tirzepatide,Eructation,61,1054,5.8
+tirzepatide,Abdominal pain,51,1054,4.8
+tirzepatide,Constipation,49,1054,4.6
+tirzepatide,Anxiety,41,1054,3.9
+tirzepatide,Gastrooesophageal reflux disease,40,1054,3.8
+tirzepatide,Abdominal distension,37,1054,3.5
+tirzepatide,Dizziness,34,1054,3.2
+tirzepatide,Depressed mood,33,1054,3.1
+tirzepatide,Alopecia,30,1054,2.8
+tirzepatide,Headache,23,1054,2.2
+tirzepatide,Insomnia,22,1054,2.1
+tirzepatide,Injection site reaction,18,1054,1.7
+tirzepatide,Heart rate increased,15,1054,1.4
+tirzepatide,Increased appetite,14,1054,1.3
+tirzepatide,Rash,13,1054,1.2
+tirzepatide,Myalgia,13,1054,1.2
+tirzepatide,Decreased appetite,12,1054,1.1
+tirzepatide,Fluid retention,11,1054,1.0
+tirzepatide,Dehydration,11,1054,1.0
+retatrutide,Fatigue,25,297,8.4
+retatrutide,Nausea,24,297,8.1
+retatrutide,Depressed mood,15,297,5.1
+retatrutide,Insomnia,13,297,4.4
+retatrutide,Heart rate increased,11,297,3.7
+retatrutide,Headache,10,297,3.4
+retatrutide,Diarrhoea,10,297,3.4
+semaglutide,Nausea,53,268,19.8
+semaglutide,Fatigue,33,268,12.3
+semaglutide,Vomiting,26,268,9.7
+semaglutide,Diarrhoea,25,268,9.3
+semaglutide,Constipation,20,268,7.5
+semaglutide,Depressed mood,15,268,5.6
+semaglutide,Eructation,14,268,5.2
+semaglutide,Abdominal pain,13,268,4.9
+semaglutide,Abdominal distension,12,268,4.5
+semaglutide,Headache,10,268,3.7
+semaglutide,Gastrooesophageal reflux disease,10,268,3.7
+ghk-cu,Injection site reaction,25,138,18.1
+ghk-cu,Fatigue,14,138,10.1
+ghk-cu,Rash,10,138,7.2
+ghk-cu,Pruritus,10,138,7.2
+bpc-157,Injection site reaction,10,95,10.5
+mots-c,Fatigue,18,72,25.0
+mots-c,Injection site reaction,12,72,16.7
+cjc-1295-ipamorelin,Fatigue,10,53,18.9

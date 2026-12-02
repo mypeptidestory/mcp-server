@@ -1,0 +1,40 @@
+{
+  "note": "classification is the site's filing label for the guide, not a compound's approval status. Each guide covers a whole jurisdiction. This is general information, not legal advice. For one compound use data/peptides.json.",
+  "jurisdictions": [
+    {
+      "jurisdiction": "us-federal",
+      "title": "Are peptides legal in the United States? (2026)",
+      "classification": "research",
+      "as_of_date": "2026-06-26",
+      "guide_url": "https://www.mypeptidestory.com/legal/united-states"
+    },
+    {
+      "jurisdiction": "uk",
+      "title": "Are peptides legal in the UK? (2026)",
+      "classification": "research",
+      "as_of_date": "2026-06-26",
+      "guide_url": "https://www.mypeptidestory.com/legal/united-kingdom"
+    },
+    {
+      "jurisdiction": "eu",
+      "title": "Are peptides legal in the European Union? (2026)",
+      "classification": "research",
+      "as_of_date": "2026-06-26",
+      "guide_url": "https://www.mypeptidestory.com/legal/european-union"
+    },
+    {
+      "jurisdiction": "ca",
+      "title": "Are peptides legal in Canada? (2026)",
+      "classification": "research",
+      "as_of_date": "2026-06-26",
+      "guide_url": "https://www.mypeptidestory.com/legal/canada"
+    },
+    {
+      "jurisdiction": "au",
+      "title": "Are peptides legal in Australia? (2026)",
+      "classification": "research",
+      "as_of_date": "2026-06-26",
+      "guide_url": "https://www.mypeptidestory.com/legal/australia"
+    }
+  ]
+}

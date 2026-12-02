@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.mypeptidestory/reference",
+  "title": "MyPeptideStory reference data",
+  "description": "Read-only peptide facts, legal status, clinics, providers and open datasets.",
+  "version": "1.0.1",
+  "websiteUrl": "https://www.mypeptidestory.com/developers",
+  "repository": {
+    "url": "https://github.com/mypeptidestory/mcp-server",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.mypeptidestory.com/brand/app-icon-light.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ],
+      "theme": "light"
+    },
+    {
+      "src": "https://www.mypeptidestory.com/brand/app-icon-dark.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ],
+      "theme": "dark"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.mypeptidestory.com/api/mcp"
+    }
+  ]
+}

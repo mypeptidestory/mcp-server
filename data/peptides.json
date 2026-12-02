@@ -1,0 +1,1375 @@
+[
+  {
+    "slug": "5-amino-1mq",
+    "name": "5-Amino-1MQ",
+    "aliases": [
+      "5A1MQ",
+      "5-Amino-1-methylquinoline"
+    ],
+    "mechanism": null,
+    "evidence_grade": "D",
+    "evidence_tier": 5,
+    "best_supported_use": "Metabolic",
+    "grade_rationale": "Preclinical target; marketed ahead of human data.",
+    "graded_date": "2026-06-07",
+    "studied_uses": [],
+    "us_regulatory_status": "Not FDA-approved in the US",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/5-amino-1mq"
+  },
+  {
+    "slug": "aod-9604",
+    "name": "AOD-9604",
+    "aliases": [
+      "Anti-Obesity Drug 9604",
+      "AOD9604"
+    ],
+    "mechanism": null,
+    "evidence_grade": "D",
+    "evidence_tier": 5,
+    "best_supported_use": "Weight loss",
+    "grade_rationale": "Failed to beat placebo for weight loss in human trials.",
+    "graded_date": "2026-06-07",
+    "studied_uses": [],
+    "us_regulatory_status": "Not FDA-approved in the US",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/aod-9604"
+  },
+  {
+    "slug": "ara-290",
+    "name": "ARA-290",
+    "aliases": [
+      "Cibinetide",
+      "ARA 290",
+      "Helix B surface peptide"
+    ],
+    "mechanism": null,
+    "evidence_grade": "C",
+    "evidence_tier": 4,
+    "best_supported_use": "Small-fibre neuropathy",
+    "grade_rationale": "Small Phase 2 human trials with positive signals; no Phase 3, unapproved.",
+    "graded_date": "2026-11-11",
+    "studied_uses": [],
+    "us_regulatory_status": "Not FDA-approved in the US",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/ara-290"
+  },
+  {
+    "slug": "argireline",
+    "name": "Argireline",
+    "aliases": [
+      "Acetyl Hexapeptide-8",
+      "AHP-8",
+      "Acetyl Hexapeptide-3"
+    ],
+    "mechanism": null,
+    "evidence_grade": "B",
+    "evidence_tier": 3,
+    "best_supported_use": "Topical wrinkles",
+    "grade_rationale": "Topical cosmetic peptide with some published wrinkle data.",
+    "graded_date": "2026-06-07",
+    "studied_uses": [],
+    "us_regulatory_status": "Cosmetic ingredient (skin and hair products)",
+    "fda_category_label": "cosmetic",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/argireline"
+  },
+  {
+    "slug": "bpc-157",
+    "name": "BPC-157",
+    "aliases": [
+      "Body Protection Compound-157",
+      "Pentadecapeptide BPC 157",
+      "PL 14736"
+    ],
+    "mechanism": "Upregulates EGF, FGF, and VEGFR2-Akt-eNOS signalling to promote angiogenesis and fibroblast migration at injury sites. Appears to stabilize gastric mucosa and modulate the nitric-oxide system.",
+    "evidence_grade": "B",
+    "evidence_tier": 3,
+    "best_supported_use": "Gut / tendon repair",
+    "grade_rationale": "Extensive replicated animal data; human trials thin.",
+    "graded_date": "2026-06-07",
+    "studied_uses": [
+      {
+        "indication": "Gastric lesions / reflux damage",
+        "evidence_tier": 3
+      },
+      {
+        "indication": "Tendon / ligament recovery",
+        "evidence_tier": 3
+      },
+      {
+        "indication": "Systemic healing (off-label)",
+        "evidence_tier": 5
+      }
+    ],
+    "us_regulatory_status": "Not FDA-approved. On 30 October 2026 HHS published an interim 503A enforcement-discretion policy for this peptide, with strict conditions. It is not a 503A bulks-list listing, and HHS can withdraw it.",
+    "fda_category_label": "pcac-recommended",
+    "in_hhs_interim_503a_policy_2026_10_30": true,
+    "wada_flagged": true,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/bpc-157"
+  },
+  {
+    "slug": "bromantane",
+    "name": "Bromantane",
+    "aliases": [
+      "Ladasten",
+      "Ладастен",
+      "Adamantylbromphenylamine"
+    ],
+    "mechanism": "Acts as a non-classical dopaminergic and serotonergic modulator rather than a direct monoamine-reuptake blocker. Preclinical studies suggest upregulation of tyrosine hydroxylase and aromatic L-amino acid decarboxylase expression, supporting dopamine synthesis alongside mild GABAergic/anxiolytic activity.",
+    "evidence_grade": "B",
+    "evidence_tier": 3,
+    "best_supported_use": "Neurasthenia / asthenic fatigue (Russian RCTs)",
+    "grade_rationale": "Randomized placebo-controlled and multicenter Russian trials (2009–2010) showed improvements in asthenic symptoms, but independent Western trials are absent and commercial Russian production was later discontinued.",
+    "graded_date": "2026-11-26",
+    "studied_uses": [
+      {
+        "indication": "Neurasthenia / asthenia (Russian clinical trials)",
+        "evidence_tier": 2
+      }
+    ],
+    "us_regulatory_status": "Not FDA-approved in the US",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": true,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/bromantane"
+  },
+  {
+    "slug": "bronchogen",
+    "name": "Bronchogen",
+    "aliases": [
+      "AEDL peptide",
+      "Ala-Glu-Asp-Leu",
+      "Бронхоген"
+    ],
+    "mechanism": "Proposed to interact with DNA/chromatin and modulate expression of differentiation and local mucosal immunity markers (including CXCL12, Hoxa3, and secretory IgA) in bronchial epithelial cells.",
+    "evidence_grade": "D",
+    "evidence_tier": 5,
+    "best_supported_use": "Bronchial epithelium repair in obstructive lung models (rat studies)",
+    "grade_rationale": "Preclinical rat COPD models, cell-culture studies, and biophysical DNA-binding assays only; no randomized human clinical trials.",
+    "graded_date": "2026-11-26",
+    "studied_uses": [
+      {
+        "indication": "Respiratory / bronchial research (experimental)",
+        "evidence_tier": 5
+      }
+    ],
+    "us_regulatory_status": "Not FDA-approved in the US",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/bronchogen"
+  },
+  {
+    "slug": "cjc-1295-ipamorelin",
+    "name": "CJC-1295 / Ipamorelin",
+    "aliases": [
+      "CJC-1295 with DAC",
+      "CJC-1295 no DAC",
+      "Ipamorelin",
+      "GH secretagogue stack"
+    ],
+    "mechanism": "CJC-1295 is a growth-hormone-releasing hormone (GHRH) analog that binds pituitary GHRH receptors to stimulate GH secretion. Ipamorelin is a selective growth-hormone secretagogue that activates ghrelin receptors (GHS-R) to amplify GH release. The combination produces synergistic, pulsatile GH release that preserves the body's natural negative feedback loop — distinct from administering exogenous human growth hormone.",
+    "evidence_grade": "C",
+    "evidence_tier": 4,
+    "best_supported_use": "Growth-hormone axis",
+    "grade_rationale": "Real pharmacology but limited outcome data, unapproved.",
+    "graded_date": "2026-06-07",
+    "studied_uses": [
+      {
+        "indication": "Anti-aging / sleep / recovery (no DAC)",
+        "evidence_tier": 3
+      },
+      {
+        "indication": "Convenience dosing (with DAC)",
+        "evidence_tier": 4
+      }
+    ],
+    "us_regulatory_status": "FDA Category 2 · restricted from pharmacy compounding",
+    "fda_category_label": "cat2",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": true,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/cjc-1295-ipamorelin"
+  },
+  {
+    "slug": "cagrisema",
+    "name": "CagriSema",
+    "aliases": [
+      "cagrilintide + semaglutide",
+      "NN9388"
+    ],
+    "mechanism": null,
+    "evidence_grade": "B",
+    "evidence_tier": 3,
+    "best_supported_use": "Obesity",
+    "grade_rationale": "Amylin + GLP-1 combination with trial data; investigational.",
+    "graded_date": "2026-06-07",
+    "studied_uses": [],
+    "us_regulatory_status": "Not FDA-approved in the US",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/cagrisema"
+  },
+  {
+    "slug": "cardiogen",
+    "name": "Cardiogen",
+    "aliases": [
+      "AEDR peptide",
+      "Ala-Glu-Asp-Arg",
+      "Кардиоген"
+    ],
+    "mechanism": "Proposed in preclinical studies from the originating Russian group to influence cardiomyocyte proliferation and regulate p53-mediated apoptosis pathways in aging myocardial tissue cultures.",
+    "evidence_grade": "D",
+    "evidence_tier": 5,
+    "best_supported_use": "Myocardial cell proliferation & apoptosis signaling (preclinical)",
+    "grade_rationale": "Only in vitro rat myocardial tissue and rodent models exist; zero human clinical trials or independent Western replication.",
+    "graded_date": "2026-11-26",
+    "studied_uses": [
+      {
+        "indication": "Cardiac / longevity research (experimental)",
+        "evidence_tier": 5
+      }
+    ],
+    "us_regulatory_status": "Not FDA-approved in the US",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/cardiogen"
+  },
+  {
+    "slug": "cartalax",
+    "name": "Cartalax",
+    "aliases": [
+      "AED peptide",
+      "Ala-Glu-Asp",
+      "Карталакс"
+    ],
+    "mechanism": "Proposed to regulate gene expression involved in chondrogenic differentiation and reduce senescence-associated secretory phenotype (SASP) markers in aging cartilage and fibroblast cell cultures.",
+    "evidence_grade": "D",
+    "evidence_tier": 5,
+    "best_supported_use": "Chondrocyte senescence & cartilage differentiation (in vitro)",
+    "grade_rationale": "Evidence is limited to in vitro chondrocyte and mesenchymal stem cell studies; no randomized controlled human trials.",
+    "graded_date": "2026-11-26",
+    "studied_uses": [
+      {
+        "indication": "Joint / cartilage support (experimental)",
+        "evidence_tier": 5
+      }
+    ],
+    "us_regulatory_status": "Not FDA-approved in the US",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/cartalax"
+  },
+  {
+    "slug": "cerebrolysin",
+    "name": "Cerebrolysin",
+    "aliases": [
+      "FPF-1070",
+      "Cerebrolysate"
+    ],
+    "mechanism": null,
+    "evidence_grade": "A",
+    "evidence_tier": 2,
+    "best_supported_use": "Neurorecovery (stroke/dementia/TBI)",
+    "grade_rationale": "Multiple RCTs and approval abroad; modest effect sizes.",
+    "graded_date": "2026-06-07",
+    "studied_uses": [],
+    "us_regulatory_status": "Not FDA-approved in the US",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/cerebrolysin"
+  },
+  {
+    "slug": "cortagen",
+    "name": "Cortagen",
+    "aliases": [
+      "AEDP peptide",
+      "Ala-Glu-Asp-Pro",
+      "Кортаген"
+    ],
+    "mechanism": "Proposed to modulate gene expression related to cytoskeletal proteins, neurotrophic signaling, and oxidative-stress responses in neural tissue. Mouse microarray studies from the originating group reported altered expression of stress and structural genes in brain and heart tissue.",
+    "evidence_grade": "D",
+    "evidence_tier": 5,
+    "best_supported_use": "Peripheral nerve regeneration & neuroprotection (rodent models)",
+    "grade_rationale": "Preclinical mouse and rat studies only (microarray, sciatic nerve injury, chronic ischemia); no randomized human clinical trials.",
+    "graded_date": "2026-11-26",
+    "studied_uses": [
+      {
+        "indication": "Cognitive / neuroprotection (experimental)",
+        "evidence_tier": 5
+      }
+    ],
+    "us_regulatory_status": "Not FDA-approved in the US",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/cortagen"
+  },
+  {
+    "slug": "cortexin",
+    "name": "Cortexin",
+    "aliases": [
+      "Кортексин",
+      "Cortexin polypeptide complex"
+    ],
+    "mechanism": "A mixture of low-molecular-weight neuropeptides (<10 kDa) proposed to modulate excitatory/inhibitory amino acid balance, reduce oxidative stress, and support neurotrophic signaling after ischemic or traumatic brain injury. Because it is a multi-component tissue extract rather than a single defined molecule, exact receptor targets remain only partially characterized.",
+    "evidence_grade": "B",
+    "evidence_tier": 3,
+    "best_supported_use": "Acute ischemic stroke rehabilitation (Russian trials)",
+    "grade_rationale": "Multiple Russian multicenter randomized trials (n=90–490) report neurological recovery benefits, but independent Western phase III replication and FDA/EMA review are lacking.",
+    "graded_date": "2026-11-26",
+    "studied_uses": [
+      {
+        "indication": "Acute ischemic stroke / neurorehabilitation (Russian trials)",
+        "evidence_tier": 2
+      }
+    ],
+    "us_regulatory_status": "Not FDA-approved in the US",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/cortexin"
+  },
+  {
+    "slug": "dsip",
+    "name": "DSIP",
+    "aliases": [
+      "Delta sleep-inducing peptide",
+      "Delta-sleep inducing peptide"
+    ],
+    "mechanism": "Mechanism is not well characterized. Despite its name, DSIP's role in inducing delta sleep is inconsistent across studies. It appears to have broad neuromodulatory and stress-modulating activity, with proposed effects on stress-hormone regulation, circadian function, and pain — but no single well-established receptor or pathway accounts for its reported effects.",
+    "evidence_grade": "C",
+    "evidence_tier": 4,
+    "best_supported_use": "Sleep",
+    "grade_rationale": "Small, old human sleep studies with inconsistent results.",
+    "graded_date": "2026-11-11",
+    "studied_uses": [
+      {
+        "indication": "Sleep / stress (experimental, off-label)",
+        "evidence_tier": 5
+      }
+    ],
+    "us_regulatory_status": "Not FDA-approved in the US",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/dsip"
+  },
+  {
+    "slug": "dihexa",
+    "name": "Dihexa",
+    "aliases": [
+      "PNB-0408",
+      "N-hexanoic-Tyr-Ile-(6) aminohexanoic amide"
+    ],
+    "mechanism": null,
+    "evidence_grade": "D",
+    "evidence_tier": 5,
+    "best_supported_use": "Cognition",
+    "grade_rationale": "Dramatic rodent synaptogenesis; no human data, uncharacterized safety.",
+    "graded_date": "2026-06-07",
+    "studied_uses": [],
+    "us_regulatory_status": "Not FDA-approved in the US",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/dihexa"
+  },
+  {
+    "slug": "epitalon",
+    "name": "Epitalon",
+    "aliases": [
+      "Epithalon",
+      "Epithalone",
+      "AEDG peptide",
+      "Ala-Glu-Asp-Gly"
+    ],
+    "mechanism": "Proposed to modulate the pineal gland and the neuroendocrine and antioxidant systems, and — in cell studies from the originating research group — to induce telomerase activity and telomere elongation in somatic cells. Mechanistic claims center on gene-expression regulation and circadian/melatonin signaling, but the pathways are not well characterized outside the originating laboratories.",
+    "evidence_grade": "C",
+    "evidence_tier": 4,
+    "best_supported_use": "Longevity / sleep rhythm",
+    "grade_rationale": "Small human studies, almost all from the originating Russian group.",
+    "graded_date": "2026-11-11",
+    "studied_uses": [
+      {
+        "indication": "Longevity / 'anti-aging' (experimental)",
+        "evidence_tier": 5
+      }
+    ],
+    "us_regulatory_status": "Not FDA-approved. On 30 October 2026 HHS published an interim 503A enforcement-discretion policy for this peptide, with strict conditions. It is not a 503A bulks-list listing, and HHS can withdraw it.",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": true,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/epitalon"
+  },
+  {
+    "slug": "foxo4-dri",
+    "name": "FOXO4-DRI",
+    "aliases": [
+      "FOXO4 D-retro-inverso peptide",
+      "ProxofIM",
+      "Proxofim"
+    ],
+    "mechanism": null,
+    "evidence_grade": "D",
+    "evidence_tier": 5,
+    "best_supported_use": "Senolytic / longevity",
+    "grade_rationale": "Mouse data and big anti-aging claims; no human evidence.",
+    "graded_date": "2026-06-07",
+    "studied_uses": [],
+    "us_regulatory_status": "Not FDA-approved in the US",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/foxo4-dri"
+  },
+  {
+    "slug": "ghk-cu",
+    "name": "GHK-Cu",
+    "aliases": [
+      "Copper peptide",
+      "Glycyl-L-histidyl-L-lysine:copper(II)",
+      "Tripeptide-1 Cu"
+    ],
+    "mechanism": "Copper-binding tripeptide that acts as a chaperone delivering Cu²⁺ to lysyl oxidase and other enzymes involved in collagen cross-linking. Modulates matrix metalloproteinase expression, suppresses oxidative stress via SOD/catalase induction, and upregulates collagen-I and glycosaminoglycan synthesis.",
+    "evidence_grade": "B",
+    "evidence_tier": 3,
+    "best_supported_use": "Topical skin (collagen/barrier)",
+    "grade_rationale": "Best evidence is topical; systemic claims weaker.",
+    "graded_date": "2026-06-07",
+    "studied_uses": [
+      {
+        "indication": "Photoaging / wrinkle appearance",
+        "evidence_tier": 2
+      },
+      {
+        "indication": "Post-procedure skin recovery",
+        "evidence_tier": 3
+      },
+      {
+        "indication": "Hair density (off-label)",
+        "evidence_tier": 4
+      }
+    ],
+    "us_regulatory_status": "Cosmetic ingredient (skin and hair products)",
+    "fda_category_label": "cosmetic",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": true,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/ghk-cu"
+  },
+  {
+    "slug": "kpv",
+    "name": "KPV",
+    "aliases": [
+      "Lysine-Proline-Valine",
+      "α-MSH(11-13)"
+    ],
+    "mechanism": "Inhibits the NF-κB inflammatory signaling pathway, reducing transcription of pro-inflammatory cytokines (TNF-α, IL-6, IL-1β). Acts on the melanocortin receptor system. The PepT1 transporter in intestinal epithelium actively uptakes KPV, giving it unusual oral bioavailability among small peptides and concentrating effect locally in gut tissue.",
+    "evidence_grade": "C",
+    "evidence_tier": 4,
+    "best_supported_use": "Anti-inflammatory (IBD/MCAS)",
+    "grade_rationale": "Promising preclinical; little human outcome data.",
+    "graded_date": "2026-06-07",
+    "studied_uses": [
+      {
+        "indication": "Inflammatory bowel symptoms (IBD, MCAS)",
+        "evidence_tier": 4
+      },
+      {
+        "indication": "Skin inflammation (eczema, dermatitis)",
+        "evidence_tier": 4
+      },
+      {
+        "indication": "Systemic anti-inflammatory (off-label)",
+        "evidence_tier": 5
+      }
+    ],
+    "us_regulatory_status": "Not FDA-approved. On 30 October 2026 HHS published an interim 503A enforcement-discretion policy for this peptide, with strict conditions. It is not a 503A bulks-list listing, and HHS can withdraw it.",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": true,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/kpv"
+  },
+  {
+    "slug": "kisspeptin",
+    "name": "Kisspeptin",
+    "aliases": [
+      "Kisspeptin-10",
+      "Kisspeptin-54",
+      "Metastin",
+      "KISS1"
+    ],
+    "mechanism": "Kisspeptin neurons in the hypothalamus are master regulators of the hypothalamic-pituitary-gonadal axis: kisspeptin binds the KISS1R (GPR54) receptor on GnRH neurons, triggering GnRH release, which drives pituitary LH and FSH secretion and downstream sex-hormone production. Beyond the endocrine axis, controlled human studies indicate kisspeptin also modulates limbic brain regions involved in sexual and emotional processing.",
+    "evidence_grade": "B",
+    "evidence_tier": 3,
+    "best_supported_use": "Reproductive hormone stimulation",
+    "grade_rationale": "Controlled human studies on LH/FSH and IVF egg maturation; unapproved.",
+    "graded_date": "2026-11-11",
+    "studied_uses": [
+      {
+        "indication": "Reproductive-axis stimulation / sexual function (clinical research)",
+        "evidence_tier": 3
+      }
+    ],
+    "us_regulatory_status": "Not FDA-approved in the US",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/kisspeptin"
+  },
+  {
+    "slug": "ll-37",
+    "name": "LL-37",
+    "aliases": [
+      "Cathelicidin",
+      "hCAP18 fragment",
+      "Human cathelicidin antimicrobial peptide"
+    ],
+    "mechanism": null,
+    "evidence_grade": "C",
+    "evidence_tier": 4,
+    "best_supported_use": "Venous leg ulcers (topical)",
+    "grade_rationale": "Small positive RCT, then a larger Phase 2b that found no overall benefit.",
+    "graded_date": "2026-11-11",
+    "studied_uses": [],
+    "us_regulatory_status": "Not FDA-approved in the US",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/ll-37"
+  },
+  {
+    "slug": "larazotide",
+    "name": "Larazotide",
+    "aliases": [
+      "Larazotide acetate",
+      "AT-1001",
+      "INN-202"
+    ],
+    "mechanism": "Larazotide is a tight-junction regulator that antagonizes zonulin-mediated opening of intestinal epithelial tight junctions, thereby reducing paracellular permeability ('leaky gut'). By tightening the gut barrier and limiting antigen passage, it aims to reduce the immune activation that drives symptoms in conditions like celiac disease. It acts locally in the gut lumen and is minimally absorbed systemically.",
+    "evidence_grade": "C",
+    "evidence_tier": 4,
+    "best_supported_use": "Celiac gut barrier",
+    "grade_rationale": "Modest Phase 2 signal in celiac disease; Phase 3 stopped for futility.",
+    "graded_date": "2026-11-11",
+    "studied_uses": [
+      {
+        "indication": "Celiac disease (persistent symptoms despite gluten-free diet) — clinical trials",
+        "evidence_tier": 3
+      },
+      {
+        "indication": "Intestinal permeability / 'leaky gut' (off-label, experimental)",
+        "evidence_tier": 5
+      }
+    ],
+    "us_regulatory_status": "Not FDA-approved in the US",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/larazotide"
+  },
+  {
+    "slug": "livagen",
+    "name": "Livagen",
+    "aliases": [
+      "KEDA peptide",
+      "Lys-Glu-Asp-Ala",
+      "Ливаген"
+    ],
+    "mechanism": "Proposed to induce decondensation of heterochromatin and activate ribosomal genes in aging lymphocytes, increase protein synthesis rhythms in aged rat hepatocytes, and inhibit enkephalin-degrading enzymes in preclinical assays.",
+    "evidence_grade": "D",
+    "evidence_tier": 5,
+    "best_supported_use": "Chromatin activation & hepatocyte protein synthesis (in vitro)",
+    "grade_rationale": "Published evidence consists of in vitro rat hepatocyte and human lymphocyte chromatin studies from Russian labs; zero clinical trials.",
+    "graded_date": "2026-11-26",
+    "studied_uses": [
+      {
+        "indication": "Liver / cellular aging research (experimental)",
+        "evidence_tier": 5
+      }
+    ],
+    "us_regulatory_status": "Not FDA-approved in the US",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/livagen"
+  },
+  {
+    "slug": "mk-677",
+    "name": "MK-677 (Ibutamoren)",
+    "aliases": [
+      "Ibutamoren",
+      "Ibutamoren mesylate",
+      "MK-0677",
+      "L-163,191"
+    ],
+    "mechanism": "Acts as an agonist at the ghrelin receptor (GHS-R1a), mimicking ghrelin to stimulate growth-hormone release from the pituitary and raising downstream IGF-1. Unlike injectable secretagogues, it is orally bioavailable and long-acting, producing sustained rather than pulsatile stimulation — which underlies both its convenience and its higher tendency toward desensitization, water retention, and effects on insulin sensitivity and blood glucose.",
+    "evidence_grade": "B",
+    "evidence_tier": 3,
+    "best_supported_use": "Raising GH / IGF-1",
+    "grade_rationale": "Human RCTs raise GH, IGF-1 and lean mass; no functional benefit shown.",
+    "graded_date": "2026-11-11",
+    "studied_uses": [
+      {
+        "indication": "GH/IGF-1 elevation (recovery, sleep, body composition)",
+        "evidence_tier": 3
+      }
+    ],
+    "us_regulatory_status": "Not FDA-approved in the US",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": true,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/mk-677"
+  },
+  {
+    "slug": "mots-c",
+    "name": "MOTS-c",
+    "aliases": [
+      "Mitochondrial ORF of the twelve S rRNA type-c",
+      "Mitochondrial-derived peptide"
+    ],
+    "mechanism": "Encoded within the mitochondrial 12S rRNA region, MOTS-c translocates to the nucleus under metabolic stress and activates AMPK signaling, promoting glucose uptake, fatty-acid metabolism, and metabolic flexibility. In rodent studies it improves insulin sensitivity, counters diet-induced obesity, and mimics some adaptations of exercise — leading to its characterization as an exercise-mimetic and a metabolic-aging modulator.",
+    "evidence_grade": "D",
+    "evidence_tier": 5,
+    "best_supported_use": "Metabolic health",
+    "grade_rationale": "Mouse and mechanistic data; minimal human evidence.",
+    "graded_date": "2026-11-11",
+    "studied_uses": [
+      {
+        "indication": "Metabolic support / 'exercise-mimetic' (off-label, experimental)",
+        "evidence_tier": 5
+      }
+    ],
+    "us_regulatory_status": "Not FDA-approved. On 30 October 2026 HHS published an interim 503A enforcement-discretion policy for this peptide, with strict conditions. It is not a 503A bulks-list listing, and HHS can withdraw it.",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": true,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/mots-c"
+  },
+  {
+    "slug": "matrixyl-3000",
+    "name": "Matrixyl 3000",
+    "aliases": [
+      "Palmitoyl Tripeptide-1",
+      "Palmitoyl Tetrapeptide-7",
+      "Pal-GHK + Pal-GQPR"
+    ],
+    "mechanism": null,
+    "evidence_grade": "C",
+    "evidence_tier": 4,
+    "best_supported_use": "Topical skin",
+    "grade_rationale": "Cosmetic peptide blend with manufacturer-backed data.",
+    "graded_date": "2026-06-07",
+    "studied_uses": [],
+    "us_regulatory_status": "Cosmetic ingredient (skin and hair products)",
+    "fda_category_label": "cosmetic",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/matrixyl-3000"
+  },
+  {
+    "slug": "melanotan-i",
+    "name": "Melanotan-II",
+    "aliases": [
+      "MT-II",
+      "MT2"
+    ],
+    "mechanism": null,
+    "evidence_grade": "C",
+    "evidence_tier": 4,
+    "best_supported_use": "Tanning",
+    "grade_rationale": "Genuinely works, but unapproved with real safety concerns.",
+    "graded_date": "2026-06-07",
+    "studied_uses": [],
+    "us_regulatory_status": "Not FDA-approved · restricted or banned in several countries",
+    "fda_category_label": "scheduled",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/melanotan-ii"
+  },
+  {
+    "slug": "melanotan-ii",
+    "name": "Melanotan-II",
+    "aliases": [
+      "MT-II",
+      "MT2"
+    ],
+    "mechanism": null,
+    "evidence_grade": "C",
+    "evidence_tier": 4,
+    "best_supported_use": "Tanning",
+    "grade_rationale": "Genuinely works, but unapproved with real safety concerns.",
+    "graded_date": "2026-06-07",
+    "studied_uses": [],
+    "us_regulatory_status": "Not FDA-approved · restricted or banned in several countries",
+    "fda_category_label": "scheduled",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/melanotan-ii"
+  },
+  {
+    "slug": "noopept",
+    "name": "Noopept",
+    "aliases": [
+      "Omberacetam",
+      "GVS-111",
+      "Ноопепт"
+    ],
+    "mechanism": "Metabolized into cycloprolylglycine, an endogenous cyclic dipeptide. Preclinical studies suggest modulation of AMPA/NMDA glutamatergic signaling, antioxidant protection against amyloid-beta toxicity, and increased hippocampal BDNF and NGF expression in rodents.",
+    "evidence_grade": "C",
+    "evidence_tier": 4,
+    "best_supported_use": "Vascular & post-traumatic mild cognitive impairment (Russian clinical studies)",
+    "grade_rationale": "Small Russian clinical trials report modest cognitive scores in impaired patients, but there are no independent Western RCTs and no evidence of benefit in healthy adults.",
+    "graded_date": "2026-11-26",
+    "studied_uses": [
+      {
+        "indication": "Mild cognitive impairment (Russian clinical studies)",
+        "evidence_tier": 2
+      }
+    ],
+    "us_regulatory_status": "Not FDA-approved in the US",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/noopept"
+  },
+  {
+    "slug": "orforglipron",
+    "name": "Orforglipron",
+    "aliases": [
+      "LY3502970",
+      "Foundayo",
+      "Foundayo"
+    ],
+    "mechanism": null,
+    "evidence_grade": "A",
+    "evidence_tier": 2,
+    "best_supported_use": "Weight / glucose (oral)",
+    "grade_rationale": "Oral small-molecule GLP-1, FDA-approved 2026 (Foundayo), backed by Phase 3 ATTAIN trials.",
+    "graded_date": "2026-06-07",
+    "studied_uses": [],
+    "us_regulatory_status": "FDA-approved in the US as Foundayo tablets on 1 April 2026 for chronic weight management in adults with obesity, or overweight plus a weight-related condition. The MHRA authorised that branded tablet in the UK on 10 August 2026 for weight management and type 2 diabetes. The EU record is a CHMP positive opinion of 15 October 2026. The EMA page updated 16 October 2026 does not show a European Commission decision. Compounded or research-chemical orforglipron is outside these records and outside the 30 October 2026 interim 503A policy, which covers six other peptides and is not a bulks-list listing.",
+    "fda_category_label": "approved",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [
+      {
+        "regulator": "FDA",
+        "jurisdiction": "US",
+        "status": "approved",
+        "date": "2026-04-01",
+        "product": "Foundayo (orforglipron) tablets",
+        "indication": "Chronic weight management in adults with obesity, or with overweight and at least one weight-related condition, with a reduced-calorie diet and increased physical activity.",
+        "scope": "The approval is the branded prescription tablet. Compounded orforglipron and research-chemical product sit outside it. The FDA announcement describes a weight-management use, not a type 2 diabetes indication.",
+        "sourceUrl": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-molecular-entity-under-national-priority-voucher-program",
+        "sourceLabel": "FDA press announcement, 1 April 2026",
+        "form": "oral tablet"
+      },
+      {
+        "regulator": "MHRA",
+        "jurisdiction": "UK",
+        "status": "approved",
+        "date": "2026-08-10",
+        "product": "Foundayo (orforglipron) tablets",
+        "indication": "Weight loss and weight maintenance in adults with a BMI of 30 or above, or a BMI of 27 to 30 with a weight-related comorbidity, with diet and activity. Also to improve glycaemic control in insufficiently controlled type 2 diabetes.",
+        "scope": "Prescription-only, from a registered pharmacy. The MHRA said it was not available on the NHS at authorisation. NHS use waits on a NICE evaluation. This UK authorisation is separate from the FDA approval.",
+        "sourceUrl": "https://www.gov.uk/government/news/uk-first-in-europe-to-authorise-orforglipron-for-weight-management-and-type-2-diabetes",
+        "sourceLabel": "MHRA / GOV.UK, 10 August 2026",
+        "form": "oral tablet"
+      },
+      {
+        "regulator": "EMA",
+        "jurisdiction": "EU",
+        "status": "chmp-positive-opinion",
+        "date": "2026-10-15",
+        "product": "Foundayo (orforglipron) tablets",
+        "indication": "The CHMP recommended a marketing authorisation for type 2 diabetes mellitus and for weight management.",
+        "scope": "A positive CHMP opinion is not a European Commission marketing authorisation. The EMA page, last updated 16 October 2026, records the opinion and lists the Commission decision as a later step.",
+        "sourceUrl": "https://www.ema.europa.eu/en/medicines/human/EPAR/foundayo",
+        "sourceLabel": "EMA Foundayo page, opinion 15 October 2026, page updated 16 October 2026",
+        "form": "oral tablet"
+      }
+    ],
+    "page_url": "https://www.mypeptidestory.com/peptides/orforglipron"
+  },
+  {
+    "slug": "oxytocin",
+    "name": "Oxytocin",
+    "aliases": [
+      "Pitocin",
+      "the love hormone"
+    ],
+    "mechanism": null,
+    "evidence_grade": "C",
+    "evidence_tier": 4,
+    "best_supported_use": "Bonding / anxiety / libido",
+    "grade_rationale": "Approved hormone, but biohacking uses are off-label and thin.",
+    "graded_date": "2026-06-07",
+    "studied_uses": [],
+    "us_regulatory_status": "FDA-approved prescription medicine",
+    "fda_category_label": "approved",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/oxytocin"
+  },
+  {
+    "slug": "p21-peptide",
+    "name": "P21",
+    "aliases": [
+      "P021",
+      "ciliary neurotrophic factor mimetic"
+    ],
+    "mechanism": null,
+    "evidence_grade": "D",
+    "evidence_tier": 5,
+    "best_supported_use": "Neurogenesis",
+    "grade_rationale": "Preclinical neurogenic peptide; human evidence absent.",
+    "graded_date": "2026-06-07",
+    "studied_uses": [],
+    "us_regulatory_status": "Not FDA-approved in the US",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/p21-peptide"
+  },
+  {
+    "slug": "pt-141",
+    "name": "PT-141",
+    "aliases": [
+      "Bremelanotide",
+      "Vyleesi",
+      "Vyleesi"
+    ],
+    "mechanism": "Non-selective melanocortin receptor agonist with primary activity at MC3R and MC4R receptors in the central nervous system. Modulates dopaminergic and oxytocin signaling pathways involved in sexual desire and arousal. Mechanism is central (in the brain) rather than peripheral (vascular), distinguishing it from PDE5 inhibitors.",
+    "evidence_grade": "A",
+    "evidence_tier": 2,
+    "best_supported_use": "Hypoactive sexual desire (women)",
+    "grade_rationale": "Approved (Vyleesi) for HSDD; narrow but real.",
+    "graded_date": "2026-06-07",
+    "studied_uses": [
+      {
+        "indication": "HSDD (premenopausal women, on-label)",
+        "evidence_tier": 1
+      },
+      {
+        "indication": "Off-label sexual dysfunction (research-chemical PT-141)",
+        "evidence_tier": 3
+      }
+    ],
+    "us_regulatory_status": "FDA-approved prescription medicine",
+    "fda_category_label": "approved",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/pt-141"
+  },
+  {
+    "slug": "pinealon",
+    "name": "Pinealon",
+    "aliases": [
+      "EDR peptide",
+      "Glu-Asp-Arg"
+    ],
+    "mechanism": null,
+    "evidence_grade": "D",
+    "evidence_tier": 5,
+    "best_supported_use": "Brain ageing",
+    "grade_rationale": "Cell and animal studies from a single research group.",
+    "graded_date": "2026-11-11",
+    "studied_uses": [],
+    "us_regulatory_status": "Not FDA-approved in the US",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/pinealon"
+  },
+  {
+    "slug": "retatrutide",
+    "name": "Retatrutide",
+    "aliases": [
+      "LY3437943",
+      "GGG triple agonist"
+    ],
+    "mechanism": null,
+    "evidence_grade": "B",
+    "evidence_tier": 3,
+    "best_supported_use": "Obesity",
+    "grade_rationale": "Biggest phase-2 weight loss yet (~24%); investigational, phase-3 ongoing.",
+    "graded_date": "2026-06-07",
+    "studied_uses": [],
+    "us_regulatory_status": "Not FDA-approved in the US",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/retatrutide"
+  },
+  {
+    "slug": "snap-8",
+    "name": "SNAP-8",
+    "aliases": [
+      "Acetyl Octapeptide-3",
+      "AOP-3"
+    ],
+    "mechanism": null,
+    "evidence_grade": "C",
+    "evidence_tier": 4,
+    "best_supported_use": "Topical wrinkles",
+    "grade_rationale": "Topical cosmetic peptide; limited independent data.",
+    "graded_date": "2026-06-07",
+    "studied_uses": [],
+    "us_regulatory_status": "Cosmetic ingredient (skin and hair products)",
+    "fda_category_label": "cosmetic",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/snap-8"
+  },
+  {
+    "slug": "ss-31",
+    "name": "SS-31 (Elamipretide)",
+    "aliases": [
+      "SS-31",
+      "SS31",
+      "Elamipretide",
+      "MTP-131",
+      "Bendavia",
+      "Forzinity",
+      "Forzinity"
+    ],
+    "mechanism": null,
+    "evidence_grade": "A",
+    "evidence_tier": 2,
+    "best_supported_use": "Barth syndrome",
+    "grade_rationale": "FDA accelerated approval (Forzinity) on small trials; off-label uses unstudied.",
+    "graded_date": "2026-11-11",
+    "studied_uses": [],
+    "us_regulatory_status": "FDA accelerated approval in the US as Forzinity (elamipretide) on 19 September 2025, to improve muscle strength in Barth syndrome when the person weighs at least 30 kg. Research-supplier SS-31 vials are not Forzinity. Uses outside Barth syndrome are outside that approval.",
+    "fda_category_label": "approved",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [
+      {
+        "regulator": "FDA",
+        "jurisdiction": "US",
+        "status": "accelerated-approval",
+        "date": "2025-09-19",
+        "product": "Forzinity (elamipretide) injection",
+        "indication": "To improve muscle strength in adults and children with Barth syndrome weighing at least 30 kg.",
+        "scope": "Accelerated approval on knee-extensor muscle strength, an intermediate endpoint. A confirmatory trial is a condition of approval. The approval does not cover mitochondrial myopathy, macular degeneration, wellness, or anti-aging use. Research-supplier SS-31 vials are not Forzinity.",
+        "sourceUrl": "https://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-first-treatment-barth-syndrome",
+        "sourceLabel": "FDA press announcement, 19 September 2025",
+        "form": "subcutaneous injection"
+      }
+    ],
+    "page_url": "https://www.mypeptidestory.com/peptides/ss-31"
+  },
+  {
+    "slug": "selank",
+    "name": "Selank",
+    "aliases": [
+      "TP-7",
+      "TP7"
+    ],
+    "mechanism": null,
+    "evidence_grade": "C",
+    "evidence_tier": 4,
+    "best_supported_use": "Anxiety",
+    "grade_rationale": "Russian anxiolytic data; limited Western evidence.",
+    "graded_date": "2026-06-07",
+    "studied_uses": [],
+    "us_regulatory_status": "Not FDA-approved in the US",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/selank"
+  },
+  {
+    "slug": "semaglutide",
+    "name": "Semaglutide",
+    "aliases": [
+      "Wegovy",
+      "Ozempic",
+      "Rybelsus",
+      "Wegovy",
+      "Ozempic",
+      "Rybelsus"
+    ],
+    "mechanism": "GLP-1 receptor agonist. Mimics the natural incretin hormone GLP-1: stimulates glucose-dependent insulin secretion, suppresses glucagon, slows gastric emptying, and reduces appetite via central nervous system pathways in the hypothalamus and brainstem.",
+    "evidence_grade": "S",
+    "evidence_tier": 1,
+    "best_supported_use": "Obesity / type 2 diabetes",
+    "grade_rationale": "GLP-1 agonist; large STEP + cardiovascular trials, approved.",
+    "graded_date": "2026-06-07",
+    "studied_uses": [
+      {
+        "indication": "Type 2 diabetes",
+        "evidence_tier": 1
+      },
+      {
+        "indication": "Chronic weight management",
+        "evidence_tier": 1
+      },
+      {
+        "indication": "Type 2 diabetes (oral)",
+        "evidence_tier": 1
+      }
+    ],
+    "us_regulatory_status": "FDA-approved prescription medicine",
+    "fda_category_label": "approved",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/semaglutide"
+  },
+  {
+    "slug": "semax",
+    "name": "Semax",
+    "aliases": [
+      "Met-Glu-His-Phe-Pro-Gly-Pro",
+      "ACTH(4-7) Pro-Gly-Pro analog",
+      "Semax (Russia)"
+    ],
+    "mechanism": "Induces BDNF and NGF expression in the hippocampus and prefrontal cortex. Modulates dopaminergic and serotonergic systems; upregulates enkephalinase activity. Effects are acute (within 10–30 min) and persistent (gene-expression changes 24+ hours).",
+    "evidence_grade": "C",
+    "evidence_tier": 4,
+    "best_supported_use": "Focus / neuroprotection",
+    "grade_rationale": "Russian clinical use; Western replication thin.",
+    "graded_date": "2026-06-07",
+    "studied_uses": [
+      {
+        "indication": "Acute cognitive / attention",
+        "evidence_tier": 3
+      },
+      {
+        "indication": "Stroke recovery (Russian RCT)",
+        "evidence_tier": 2
+      },
+      {
+        "indication": "Maintenance / nootropic use",
+        "evidence_tier": 5
+      }
+    ],
+    "us_regulatory_status": "Not FDA-approved. On 30 October 2026 HHS published an interim 503A enforcement-discretion policy for this peptide, with strict conditions. It is not a 503A bulks-list listing, and HHS can withdraw it.",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": true,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/semax"
+  },
+  {
+    "slug": "sermorelin",
+    "name": "Sermorelin",
+    "aliases": [
+      "GRF 1-29",
+      "Geref"
+    ],
+    "mechanism": null,
+    "evidence_grade": "B",
+    "evidence_tier": 3,
+    "best_supported_use": "Growth-hormone axis",
+    "grade_rationale": "GHRH analog, historically approved; limited outcome data.",
+    "graded_date": "2026-06-07",
+    "studied_uses": [],
+    "us_regulatory_status": "Previously FDA-approved (withdrawn 2008) · 503A compounded in the US",
+    "fda_category_label": "approved",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": true,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/sermorelin"
+  },
+  {
+    "slug": "tb-500",
+    "name": "TB-500",
+    "aliases": [
+      "Thymosin Beta-4 fragment",
+      "Tβ4 17-23"
+    ],
+    "mechanism": null,
+    "evidence_grade": "C",
+    "evidence_tier": 4,
+    "best_supported_use": "Tissue repair",
+    "grade_rationale": "Thymosin beta-4 fragment; largely animal data.",
+    "graded_date": "2026-06-07",
+    "studied_uses": [],
+    "us_regulatory_status": "Not FDA-approved. On 30 October 2026 HHS published an interim 503A enforcement-discretion policy for this peptide, with strict conditions. It is not a 503A bulks-list listing, and HHS can withdraw it.",
+    "fda_category_label": "pcac-recommended",
+    "in_hhs_interim_503a_policy_2026_10_30": true,
+    "wada_flagged": true,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/tb-500"
+  },
+  {
+    "slug": "tesamorelin",
+    "name": "Tesamorelin",
+    "aliases": [
+      "TH9507",
+      "Egrifta"
+    ],
+    "mechanism": null,
+    "evidence_grade": "A",
+    "evidence_tier": 2,
+    "best_supported_use": "HIV-associated visceral fat",
+    "grade_rationale": "FDA-approved (Egrifta) with real trial evidence for that use.",
+    "graded_date": "2026-06-07",
+    "studied_uses": [],
+    "us_regulatory_status": "FDA-approved prescription medicine",
+    "fda_category_label": "approved",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": true,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/tesamorelin"
+  },
+  {
+    "slug": "tesofensine",
+    "name": "Tesofensine",
+    "aliases": [
+      "NS2330"
+    ],
+    "mechanism": null,
+    "evidence_grade": "B",
+    "evidence_tier": 3,
+    "best_supported_use": "Weight loss",
+    "grade_rationale": "Phase-2 human trials; development troubled, not approved.",
+    "graded_date": "2026-06-07",
+    "studied_uses": [],
+    "us_regulatory_status": "Not FDA-approved in the US",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/tesofensine"
+  },
+  {
+    "slug": "thymalin",
+    "name": "Thymalin",
+    "aliases": [
+      "Thymalinum",
+      "Timalin",
+      "Thymaline"
+    ],
+    "mechanism": null,
+    "evidence_grade": "C",
+    "evidence_tier": 4,
+    "best_supported_use": "Immune support",
+    "grade_rationale": "Russian clinical studies from the originating group; little independent replication.",
+    "graded_date": "2026-11-11",
+    "studied_uses": [],
+    "us_regulatory_status": "Not FDA-approved in the US",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/thymalin"
+  },
+  {
+    "slug": "thymogen",
+    "name": "Thymogen",
+    "aliases": [
+      "EW peptide",
+      "Glu-Trp",
+      "Oglufanide",
+      "IM862",
+      "Тимоген"
+    ],
+    "mechanism": "Proposed to modulate T-lymphocyte differentiation, innate immune signaling, and inflammatory cytokine balance in monocytes/macrophages. Outside Russia, oglufanide (IM862) was also investigated for anti-angiogenic and immunomodulatory properties.",
+    "evidence_grade": "C",
+    "evidence_tier": 4,
+    "best_supported_use": "Immune modulation & cellular immunity (Russian clinical & preclinical studies)",
+    "grade_rationale": "Extensive Russian preclinical and clinical literature plus early Western oncology/immunology investigation (IM862/oglufanide), but no FDA or EMA approval.",
+    "graded_date": "2026-11-26",
+    "studied_uses": [
+      {
+        "indication": "Immune support (Russian clinical literature)",
+        "evidence_tier": 3
+      }
+    ],
+    "us_regulatory_status": "Not FDA-approved in the US",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/thymogen"
+  },
+  {
+    "slug": "thymosin-alpha-1",
+    "name": "Thymosin Alpha-1",
+    "aliases": [
+      "TA-1",
+      "TA1",
+      "Ta1",
+      "Tα1",
+      "Thymalfasin",
+      "Zadaxin",
+      "Thymosin alpha 1",
+      "Zadaxin"
+    ],
+    "mechanism": null,
+    "evidence_grade": "B",
+    "evidence_tier": 3,
+    "best_supported_use": "Chronic hepatitis B (immune adjunct)",
+    "grade_rationale": "Approved outside the US (Zadaxin) on human trials; results mixed beyond hepatitis B.",
+    "graded_date": "2026-11-11",
+    "studied_uses": [],
+    "us_regulatory_status": null,
+    "fda_category_label": null,
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/thymosin-alpha-1"
+  },
+  {
+    "slug": "thymosin-beta-4",
+    "name": "Thymosin Beta-4",
+    "aliases": [
+      "Tβ4",
+      "TB4",
+      "Thymosin β4",
+      "RGN-259",
+      "RGN-137"
+    ],
+    "mechanism": null,
+    "evidence_grade": "C",
+    "evidence_tier": 4,
+    "best_supported_use": "Eye-surface and wound healing",
+    "grade_rationale": "Small human trials of eye drops and gels with mixed results; unapproved.",
+    "graded_date": "2026-11-11",
+    "studied_uses": [],
+    "us_regulatory_status": "Not FDA-approved in the US",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": true,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/thymosin-beta-4"
+  },
+  {
+    "slug": "tirzepatide",
+    "name": "Tirzepatide",
+    "aliases": [
+      "Mounjaro",
+      "Zepbound",
+      "Mounjaro",
+      "Zepbound"
+    ],
+    "mechanism": "Dual GIP and GLP-1 receptor agonist. The dual-incretin mechanism produces stronger glucose-dependent insulin secretion, deeper appetite suppression, and greater weight loss than GLP-1 mono-agonism alone. The exact contribution of GIP receptor activity is still being characterized.",
+    "evidence_grade": "S",
+    "evidence_tier": 1,
+    "best_supported_use": "Obesity / type 2 diabetes",
+    "grade_rationale": "GIP/GLP-1 dual agonist; ~21% weight loss in SURMOUNT-1, approved.",
+    "graded_date": "2026-06-07",
+    "studied_uses": [
+      {
+        "indication": "Type 2 diabetes",
+        "evidence_tier": 1
+      },
+      {
+        "indication": "Chronic weight management",
+        "evidence_tier": 1
+      },
+      {
+        "indication": "Obstructive sleep apnea",
+        "evidence_tier": 1
+      }
+    ],
+    "us_regulatory_status": "FDA-approved prescription medicine",
+    "fda_category_label": "approved",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/tirzepatide"
+  },
+  {
+    "slug": "vesugen",
+    "name": "Vesugen",
+    "aliases": [
+      "KED peptide",
+      "Lys-Glu-Asp",
+      "Везуген"
+    ],
+    "mechanism": "Proposed by the St. Petersburg Institute of Bioregulation and Gerontology to interact with DNA/histone complexes and modulate expression of endothelial proliferation and differentiation genes (including MKI67) during cellular senescence. Independent mechanistic validation outside the originating group is lacking.",
+    "evidence_grade": "D",
+    "evidence_tier": 5,
+    "best_supported_use": "Vascular endothelial aging (preclinical)",
+    "grade_rationale": "Supported mainly by in vitro endothelial studies and small Russian observations from the originating group; no independent randomized human trials.",
+    "graded_date": "2026-11-26",
+    "studied_uses": [
+      {
+        "indication": "Vascular / longevity research (experimental)",
+        "evidence_tier": 5
+      }
+    ],
+    "us_regulatory_status": "Not FDA-approved in the US",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/vesugen"
+  },
+  {
+    "slug": "vilon",
+    "name": "Vilon",
+    "aliases": [
+      "Lys-Glu",
+      "KE peptide",
+      "Lysyl-glutamic acid"
+    ],
+    "mechanism": null,
+    "evidence_grade": "D",
+    "evidence_tier": 5,
+    "best_supported_use": "Immune / healthy ageing",
+    "grade_rationale": "Cell and animal studies from a single research group; no independent human trials.",
+    "graded_date": "2026-11-11",
+    "studied_uses": [],
+    "us_regulatory_status": "Not FDA-approved in the US",
+    "fda_category_label": "research",
+    "in_hhs_interim_503a_policy_2026_10_30": false,
+    "wada_flagged": false,
+    "regulatory_records": [],
+    "page_url": "https://www.mypeptidestory.com/peptides/vilon"
+  }
+]
